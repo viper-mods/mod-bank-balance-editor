@@ -1288,7 +1288,7 @@ impl BankMenu {
             Row::action("Set Int Stat (CStatsMgr)...")
                 .description("Format: BASE[/ITEM[/SCOPE]]=VALUE (writes directly via CStatsMgr_SetInt)"),
         ];
-        Page::new(PAGE_DIAG, "Bank Diagnostics & Stat Probe", rows)
+        Page::new(PAGE_DIAG, "Bank Diagnostics", rows)
     }
 
     fn refresh_main(&self, g: &Game<'_>, menu: &mut Menu) {
