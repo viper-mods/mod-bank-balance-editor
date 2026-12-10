@@ -1,0 +1,7 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "bank-balance-editor"
+dll = "viper_bank_balance_editor.dll"
+name = "Bank Balance Editor"
+description = "Edit Jason and Lucia bank account balances (up to $2,000,000,000), raise the $20,000 pocket cash cap, plus cash wallet top-up, Set Cash Wallet To (exact amount: $0 / $10K / $100K / $1M / $10M / half the cap) and safehouse stash editor."
+license = "GPL-3.0-or-later"
+abi = 2
