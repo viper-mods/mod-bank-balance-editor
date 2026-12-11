@@ -1,7 +1,7 @@
 [package]
 name = "viper-bank-balance-editor"
 description = "Edit Jason's & Lucia's bank account balance to any exact amount, raise the $20,000 pocket cash cap, plus cash wallet top-up, stash editor, and currency/stat diagnostics."
-version = "0.1.9"
+version = "0.1.10"
 edition = "2021"
 license = "GPL-3.0-or-later"
 publish = false
@@ -13,7 +13,7 @@ name = "viper_bank_balance_editor"
 crate-type = ["cdylib"]
 
 [dependencies]
-viper = { git = "https://github.com/viper-community/viper", rev = "3b3fe10fc8693936a8e95e549f1de589ad4075cd" }
+viper = { git = "https://github.com/viper-community/viper", rev = "084941115bf3ecf094859086ca571f92e527bb08" }
 
 [profile.dev]
 panic = "abort"
